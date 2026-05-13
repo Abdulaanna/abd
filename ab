@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پڕۆفایلی مامۆستا عەبدوڵڵا</title>
+    <style>
+        /* ستایڵی گشتی وەک ئەپڵ */
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #1d1d1f;
+        }
+
+        /* مێنۆی سەرەوە (Navbar) */
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            height: 44px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #f5f5f7;
+            text-decoration: none;
+            font-size: 12px;
+            margin: 0 20px;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover { opacity: 1; }
+
+        /* بەشی سەرەکی (Hero Section) */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #f5f5f7; /* ڕەنگی خۆڵەمێشی کاڵی ئەپڵ */
+            padding-top: 44px;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            letter-spacing: -0.005em;
+        }
+
+        .hero p {
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        .cta-links a {
+            font-size: 21px;
+            color: #0066cc;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .cta-links a:hover { text-decoration: underline; }
+
+        /* بەشی دووەم (Section 2) */
+        .section-dark {
+            height: 100vh;
+            background-color: #000000;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .section-dark h2 { font-size: 48px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">سەرەکی</a>
+        <a href="#about">دەربارە</a>
+        <a href="#math">بابەتەکان</a>
+        <a href="#contact">پەیوەندی</a>
+    </nav>
+
+    <section class="hero">
+        <h1>مامۆستا عەبدوڵڵا تەحسین</h1>
+        <p>پسپۆڕی ماتماتیک و پەروەردە.</p>
+        <div class="cta-links">
+            <a href="#">زیاتر بزانە ></a>
+            <a href="#">پەیوەندی بکە ></a>
+        </div>
+    </section>
+
+    <section id="math" class="section-dark">
+        <h2>جیهانی ماتماتیک</h2>
+        <p>لێرەدا دەتوانیت کورتەیەک لە کارەکانت یان تیۆرمێکی گرنگ بنووسیت.</p>
+        <div class="cta-links">
+            <a href="#">خوێندنەوەی بابەتەکان ></a>
+        </div>
+    </section>
+
+</body>
+</html>
